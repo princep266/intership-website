@@ -1,70 +1,126 @@
-# Getting Started with Create React App
+# AIIntern - AI-Powered Internship Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+## 🚀 Overview
 
-In the project directory, you can run:
+AIIntern is a cutting-edge internship platform that leverages artificial intelligence to connect students with the perfect internship opportunities. Our platform uses advanced matching algorithms to ensure students find internships that align with their skills, aspirations, and career goals.
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technology Stack
 
-### `npm test`
+### Frontend
+- **React 19.1.1** - Modern JavaScript library for building user interfaces
+- **React Router DOM 7.9.1** - Client-side routing and navigation
+- **Tailwind CSS 3.4.17** - Utility-first CSS framework
+- **Framer Motion 12.23.16** - Animation and gesture library
+- **PostCSS** - CSS post-processor for enhanced styling
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Getting Started
 
-### `npm run build`
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn package manager
+- Modern web browser
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/aiintern.git
+   cd aiintern
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
 
-### `npm run eject`
+3. **Start the development server**
+   ```bash
+   npm start
+   # or
+   yarn start
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Available Scripts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- `npm start` - Runs the app in development mode
+- `npm build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm eject` - Ejects from Create React App (one-way operation)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📁 Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+src/
+├── components/          # Reusable UI components
+│   ├── Hero.jsx        # Landing page hero section
+│   ├── Navbar.jsx      # Navigation component
+│   ├── Footer.jsx      # Footer component
+│   ├── Login.jsx       # Login form component
+│   ├── Signup.jsx      # Registration form component
+│   ├── ScrollingText.jsx # Animated news banner
+│   └── ...
+├── pages/              # Page components
+│   ├── Home.jsx        # Home page
+│   ├── LoginPage.jsx   # Login page wrapper
+│   ├── SignupPage.jsx  # Signup page wrapper
+│   └── ...
+├── layouts/            # Layout components
+│   └── MainLayout.jsx  # Main application layout
+├── App.js              # Main application component
+├── index.js            # Application entry point
+└── index.css           # Global styles and Tailwind imports
+```
 
-## Learn More
+### Tailwind CSS
+The project uses Tailwind CSS with custom configuration:
+- Custom color palette
+- Extended animations
+- Glass morphism utilities
+- Responsive breakpoints
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+## 🚀 Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Build for Production
+```bash
+npm run build
+```
 
-### Analyzing the Bundle Size
+This creates an optimized production build in the `build` folder.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Deploy to Vercel
+```bash
+npm install -g vercel
+vercel --prod
+```
 
-### Making a Progressive Web App
+### Deploy to Netlify
+```bash
+npm run build
+# Upload the build folder to Netlify
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📄 License
 
-### Advanced Configuration
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
+For support, email support@aiintern.com or join our Discord community.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🔮 Roadmap
 
-### `npm run build` fails to minify
+- [ ] Backend API integration
+- [ ] User dashboard functionality
+- [ ] Advanced AI matching algorithms
+- [ ] Company portal
+- [ ] Mobile app development
+- [ ] Multi-language support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
